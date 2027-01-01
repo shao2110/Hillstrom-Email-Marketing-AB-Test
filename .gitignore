@@ -1,0 +1,36 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Конфиденциальные данные
+.env
+.env.*
+!.env.example
+
+# Исходные и обработанные данные
+data/raw/*
+data/processed/*
+
+# Сохраняем структуру папок
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Настройки редакторов
+.idea/
+.vscode/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log
