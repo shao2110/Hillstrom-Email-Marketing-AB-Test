@@ -193,7 +193,7 @@ data/raw/Online Retail.xlsx
 python -m notebook
 ```
 
-Открыть `analysis_report.ipynb` и выполнить ячейки последовательно.
+Открыть `analysis.ipynb` и выполнить ячейки последовательно.
 
 ## Ограничения исследования
 
