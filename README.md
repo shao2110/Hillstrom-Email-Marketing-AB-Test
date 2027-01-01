@@ -1,4 +1,4 @@
-# Retail Ad-hoc Analysis
+# Hillstrom-Email-Marketing-Experiment
 
 ## О проекте
 
